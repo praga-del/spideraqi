@@ -1,0 +1,116 @@
+:root{
+  --bg1:#0f2027;
+  --bg2:#203a43;
+  --bg3:#2c5364;
+  --accent:#0d9488;
+  --card:rgba(255,255,255,0.08);
+  --text:#ffffff;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  font-family: 'Segoe UI', sans-serif;
+  color:var(--text);
+  background: linear-gradient(135deg,var(--bg1),var(--bg2),var(--bg3));
+}
+
+.container{
+  max-width:1000px;
+  margin:auto;
+  padding:40px 20px;
+}
+
+header{
+  text-align:center;
+  margin-bottom:40px;
+}
+
+header h1{
+  font-size:36px;
+  margin-bottom:10px;
+}
+
+header p{
+  opacity:0.8;
+}
+
+.card{
+  background:var(--card);
+  backdrop-filter: blur(12px);
+  border-radius:16px;
+  padding:25px;
+  margin-bottom:25px;
+  box-shadow:0 8px 25px rgba(0,0,0,0.25);
+}
+
+.upload-card{
+  text-align:center;
+}
+
+.upload-card input{
+  margin:15px 0;
+  color:white;
+}
+
+button{
+  background:var(--accent);
+  color:white;
+  border:none;
+  padding:12px 24px;
+  border-radius:10px;
+  font-size:16px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  transform:translateY(-2px);
+  box-shadow:0 6px 15px rgba(0,0,0,0.3);
+}
+
+.canvas-card{
+  text-align:center;
+}
+
+canvas{
+  max-width:100%;
+  border-radius:12px;
+  border:1px solid rgba(255,255,255,0.2);
+}
+
+.results-card h2{
+  margin-bottom:20px;
+  text-align:center;
+}
+
+.stats{
+  display:flex;
+  justify-content:space-around;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.stat{
+  background:rgba(255,255,255,0.12);
+  padding:20px;
+  border-radius:12px;
+  min-width:180px;
+  text-align:center;
+}
+
+.label{
+  display:block;
+  font-size:14px;
+  opacity:0.8;
+  margin-bottom:8px;
+}
+
+.value{
+  font-size:28px;
+  font-weight:bold;
+  color:#00ffd5;
+}

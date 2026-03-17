@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Spider Web Particle Analyzer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <header>
+    <h1>🕸️ Spider Web Particle Analyzer</h1>
+    <p>Passive Air Pollution Monitoring using Natural Fibrous Collectors</p>
+  </header>
+
+  <div class="card upload-card">
+    <h2>Upload Spider Web Image</h2>
+    <input type="file" id="imageInput" accept="image/*">
+    <button onclick="analyze()">Analyze Particles</button>
+  </div>
+
+  <div class="card canvas-card">
+    <canvas id="canvas"></canvas>
+  </div>
+
+  <div class="card results-card">
+    <h2>Particle Analysis Results</h2>
+
+    <div class="stats">
+      <div class="stat">
+        <span class="label">Fine Particles</span>
+        <span class="value" id="fine">0</span>
+      </div>
+
+      <div class="stat">
+        <span class="label">Coarse Particles</span>
+        <span class="value" id="coarse">0</span>
+      </div>
+
+      <div class="stat">
+        <span class="label">Fine Ratio</span>
+        <span class="value" id="ratio">0</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script async src="https://docs.opencv.org/4.x/opencv.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
